@@ -2,65 +2,32 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<title>Zásady ochrany osobních údajů — FLAUD</title>
+<title>Flaud</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1.5rem; line-height: 1.6; color: #2b2620; }
-  h1 { font-size: 1.6rem; }
+  h1 { font-size: 2rem; margin-bottom: 0.2rem; }
+  .tagline { color: #837a5e; margin-top: 0; }
   h2 { font-size: 1.15rem; margin-top: 2rem; }
   a { color: #1a5fb4; }
 </style>
 </head>
 <body>
 
-<h1>Zásady ochrany osobních údajů — FLAUD</h1>
-<p><em>Poslední aktualizace: 2026-07-28</em></p>
+<h1>Flaud</h1>
+<p class="tagline">Soukromá aplikace pro přepis a shrnutí firemních schůzek</p>
 
-<p>FLAUD je soukromá, lokálně běžící aplikace pro přepis a shrnutí firemních schůzek. Tento
-dokument popisuje, jak appka zachází s daty při připojení k Google Disku pro účely
-zálohování starých záznamů.</p>
+<p>Flaud je lokálně běžící aplikace, která nahrávky firemních schůzek automaticky přepisuje
+a vytváří z nich přehledné shrnutí a seznam úkolů. Appka běží na počítači uživatele —
+nahrávky, přepisy i shrnutí se zpracovávají a ukládají lokálně.</p>
 
-<h2>Co appka dělá</h2>
-<p>FLAUD běží výhradně na počítači uživatele. Nahrávky schůzek, jejich přepisy a shrnutí se
-zpracovávají a ukládají lokálně. Appka se nespojuje s žádným externím serverem kromě:</p>
-<ul>
-  <li>Anthropic Claude API (pro vytvoření shrnutí a odpovědí v chatu),</li>
-  <li>Google Drive API (pouze pokud uživatel appku k Google Disku výslovně připojí).</li>
-</ul>
+<p>Appka umí volitelně, na žádost uživatele, zálohovat starší nahrávky a jejich doslovné
+přepisy na Google Disk uživatele, aby se uvolnilo místo na disku počítače. Shrnutí a
+seznam úkolů zůstávají uloženy vždy pouze lokálně.</p>
 
-<h2>Rozsah přístupu ke Google Disku</h2>
-<p>Appka používá <strong>výhradně</strong> rozsah <code>drive.file</code> (Google OAuth scope
-<code>https://www.googleapis.com/auth/drive.file</code>). To znamená:</p>
-<ul>
-  <li>Appka vidí a smí spravovat <strong>jen ty soubory, které sama na Google Disku vytvořila</strong>.</li>
-  <li>Appka <strong>nemá přístup</strong> k žádným ostatním souborům, složkám ani obsahu Disku uživatele.</li>
-  <li>Appka nikdy nečte, neprochází ani neindexuje existující obsah Disku.</li>
-</ul>
-
-<h2>Jaká data se na Disk ukládají</h2>
-<p>Po nastaveném počtu dní appka (na základě volby uživatele v nastavení appky) přesune na
-Google Disk uživatele:</p>
-<ul>
-  <li>originální zvukovou nahrávku schůzky,</li>
-  <li>doslovný textový přepis schůzky.</li>
-</ul>
-<p>Tato data appka nahrává do vlastní složky na Disku uživatele a po úspěšném nahrání smaže
-lokální kopii, aby se uvolnilo místo na disku počítače. Shrnutí, seznam úkolů a další
-odvozená data zůstávají uloženy pouze lokálně na počítači uživatele a na Google Disk se
-nikdy nenahrávají.</p>
-
-<h2>Sdílení dat s třetími stranami</h2>
-<p>Data nahraná na Google Disk nejsou sdílena, prodávána ani zpřístupňována žádné třetí
-straně. Přístup k nim má výhradně uživatel prostřednictvím svého vlastního Google účtu.</p>
-
-<h2>Odvolání přístupu</h2>
-<p>Uživatel může appce kdykoliv odebrat přístup k Google Disku na stránce
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Po
-odvolání appka ztratí přístup ke všem souborům, které dříve vytvořila, a další
-zálohování na Disk přestane fungovat, dokud uživatel appku znovu nepřipojí.</p>
-
-<h2>Kontakt</h2>
-<p>Dotazy ohledně zpracování dat: <a href="mailto:jaroslav.mrazek@katz83.com">jaroslav.mrazek@katz83.com</a></p>
+<h2>Zásady ochrany osobních údajů</h2>
+<p>Podrobný popis toho, jaká data appka zpracovává a jak zachází s přístupem ke Google
+Disku, najdete na stránce <a href="./privacy.html">Zásady ochrany osobních údajů</a>.</p>
 
 </body>
 </html>
